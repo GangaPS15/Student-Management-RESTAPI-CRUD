@@ -1,0 +1,5 @@
+com\service\StudentService.class
+com\model\Student.class
+com\repository\StudentRepository.class
+com\springboot\Student_Managemnet_REST_API_CRUD\App.class
+com\controller\StudentController.class
